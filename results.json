@@ -1,0 +1,86 @@
+{
+  "normalisation": [
+    {
+      "dominant_share": 0.0,
+      "method": "median-of-ratios",
+      "recall": 0.44849490583513424,
+      "precision": 0.972699417982437,
+      "false_positives": 3.0
+    },
+    {
+      "dominant_share": 0.0,
+      "method": "total-count",
+      "recall": 0.4470031045247161,
+      "precision": 0.9670556818874863,
+      "false_positives": 3.6666666666666665
+    },
+    {
+      "dominant_share": 0.3,
+      "method": "median-of-ratios",
+      "recall": 0.4594443586840931,
+      "precision": 0.9253948505127579,
+      "false_positives": 9.0
+    },
+    {
+      "dominant_share": 0.3,
+      "method": "total-count",
+      "recall": 0.525869181160166,
+      "precision": 0.6283194417522776,
+      "false_positives": 81.0
+    },
+    {
+      "dominant_share": 0.6,
+      "method": "median-of-ratios",
+      "recall": 0.45366411100819864,
+      "precision": 0.9259416653010777,
+      "false_positives": 8.666666666666666
+    },
+    {
+      "dominant_share": 0.6,
+      "method": "total-count",
+      "recall": 0.6559809268978766,
+      "precision": 0.13971012586916035,
+      "false_positives": 1022.3333333333334
+    }
+  ],
+  "power_by_replicates": [
+    {
+      "n_per_group": 3,
+      "recall": 0.007388305601604551,
+      "recall_sd": 0.005225824079813976,
+      "precision": NaN,
+      "called": 1.3333333333333333
+    },
+    {
+      "n_per_group": 4,
+      "recall": 0.10872956671202026,
+      "recall_sd": 0.01360880562429607,
+      "precision": 0.9565217391304347,
+      "called": 20.666666666666668
+    },
+    {
+      "n_per_group": 6,
+      "recall": 0.43391129487741803,
+      "recall_sd": 0.04200370548412153,
+      "precision": 0.9563646361101292,
+      "called": 82.0
+    },
+    {
+      "n_per_group": 8,
+      "recall": 0.6458656934243842,
+      "recall_sd": 0.02055001479863654,
+      "precision": 0.9720486225702322,
+      "called": 120.0
+    },
+    {
+      "n_per_group": 12,
+      "recall": 0.7712025804172643,
+      "recall_sd": 0.01041527689161424,
+      "precision": 0.9675925925925926,
+      "called": 144.0
+    }
+  ],
+  "null_false_positive_rate_mean": 0.0,
+  "null_false_positive_rate_max": 0.0,
+  "null_datasets": 8
+}
